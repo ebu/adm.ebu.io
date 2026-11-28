@@ -156,7 +156,7 @@ The repo [MPEG-H & ADM Test Content](https://github.com/Fraunhofer-IIS/mpegh-tes
 
 ### Netflix
 * [**Photon**](https://github.com/netflix/photon)
-   -> A tool for parsing, interpreting and validating IMF Packages including support for the S-ADM Plug-in [ST 2067-203](https://pub.smpte.org/doc/st2067-203/)
+   -> A tool for parsing, interpreting and validating IMF Packages including support for the ADM Plug-in [ST 2067-204](https://pub.smpte.org/doc/st2067-204/) and the S-ADM Plug-in [ST 2067-203](https://pub.smpte.org/doc/st2067-203/)
 
 
 ### MYRIADBITS
