@@ -4,6 +4,10 @@
 #
 ![](img/adm-ebu-io-New-Header-v1-transp.png)
 
+## Latest News
+
+[Keep up to date](news/latest_news.md) with the latest ADM project developments and announcements.
+
 ## What is it?
 
 The Audio Definition Model (ADM) is an ITU standard metadata model for describing the technical properties of audio. ADM metadata can be attached to audio files to ensure the audio is correctly handled.

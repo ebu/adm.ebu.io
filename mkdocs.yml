@@ -30,6 +30,7 @@ markdown_extensions:
   - pymdownx.superfences
 nav:
   - Home: 'index.md'
+  - News: 'news/latest_news.md'
   - Introduction:
     - What is the ADM?: 'background/what_is_the_adm.md'
     - ADM Milestones: 'background/adm-milestones.md'
